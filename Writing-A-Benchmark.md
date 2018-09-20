@@ -1,5 +1,3 @@
-# Writing a benchmark  
-
 ### Here is a simple example  
 
 ```
