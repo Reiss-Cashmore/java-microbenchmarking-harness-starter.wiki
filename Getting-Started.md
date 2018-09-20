@@ -68,8 +68,10 @@ java -jar benchmarks.jar -rf json
 > You can export your benchmark to other formats, to see them run: `java -jar benchmarks.jar -lrf`
 
 For more check out the wiki:
-Writing a benchmark
-Useful Articles
+[Writing a benchmark](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Getting-Started)
+[Useful Articles](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Useful-Articles)
+[Visualising Benchmarks](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Visualising-Benchmarks)
+[Benchmarking Decorators](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Benchmarking-Decorators)
 
 # Writing a benchmark  
 
@@ -124,10 +126,6 @@ public class SimpleBenchmark {
 ## Save your file:  
 `src/main/java/org/benchmarking/SimpleBenchmark.java`
 
-Benchmarking decorations documentation
 
 
-For more great resources check out the Wiki:
-http://hg.openjdk.java.net/code-tools/jmh/file/tip/jmh-samples/src/main/java/org/openjdk/jmh/samples/
-http://java-performance.info/jmh/
-http://java-performance.info/introduction-jmh-profilers/
+
