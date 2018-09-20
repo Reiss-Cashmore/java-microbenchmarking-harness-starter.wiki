@@ -68,63 +68,10 @@ java -jar benchmarks.jar -rf json
 > You can export your benchmark to other formats, to see them run: `java -jar benchmarks.jar -lrf`
 
 For more check out the wiki:
-[Writing a benchmark](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Getting-Started)
-[Useful Articles](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Useful-Articles)
-[Visualising Benchmarks](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Visualising-Benchmarks)
-[Benchmarking Decorators](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Benchmarking-Decorators)
-
-# Writing a benchmark  
-
-### Here is a simple example  
-
-```
-package org.benchmarking;
-
-import java.util.concurrent.TimeUnit;
-import java.util.*;
-import org.openjdk.jmh.annotations.Benchmark;
-import org.openjdk.jmh.annotations.BenchmarkMode;
-import org.openjdk.jmh.annotations.Measurement;
-import org.openjdk.jmh.annotations.Param;
-import org.openjdk.jmh.annotations.Mode;
-import org.openjdk.jmh.annotations.Scope;
-import org.openjdk.jmh.annotations.State;
-import org.openjdk.jmh.annotations.Warmup;
-
-@BenchmarkMode(Mode.AverageTime)
-@Warmup(iterations = 2, time = 750, timeUnit = TimeUnit.MILLISECONDS)
-@Measurement(iterations = 3, time = 700, timeUnit = TimeUnit.MILLISECONDS)
-public class SimpleBenchmark {
-
-
-    // To pass parameters into your test functions you must define a class decorated with @State
-    @State(Scope.Benchmark)
-    public static class BenchmarkState {
-
-        @Param({ "1", "2", "3", "4", "5"})
-        int iterations;
-
-        public void setUp() {
-            // You can use this function to prepare/preprocess any variables that need to be maniuplated before they are passed to your test function
-        }
-    }
-
-    @Benchmark
-    public static double functionToBeBenchmarked(BenchmarkState _benchmarkState){
-
-        double value = 4;
-        int iterations = _benchmarkState.iterations;
-        for (int i = 0; i < iterations; i++) {
-            value = Math.pow(value, i);
-        }
-        return value;
-    }
-
-}
-```
-
-## Save your file:  
-`src/main/java/org/benchmarking/SimpleBenchmark.java`
+[Writing A Benchmark](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Writing-A-Benchmark)  
+[Useful Articles](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Useful-Articles)  
+[Visualising Benchmarks](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Visualising-Benchmarks)  
+[Benchmarking Decorators](https://github.com/Reiss-Cashmore/java-microbenchmarking-harness-starter/wiki/Benchmarking-Decorators)  
 
 
 
