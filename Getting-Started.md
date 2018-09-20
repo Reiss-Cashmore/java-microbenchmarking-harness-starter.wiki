@@ -5,10 +5,14 @@ Using JMH is easy!
 **Using the terminal to install the JDK globally**  
   
 **Mac OSX** with Homebrew*  
-```brew cask install java```
+```
+brew cask install java
+```
 
 **Linux**  
-```sudo apt-get install openjdk-8-jdk```  
+```
+sudo apt-get install openjdk-8-jdk
+```  
 
 ## OR 
 ### Download the Tar files and install manually  
@@ -18,17 +22,23 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 ***
 
 > Validate you have installed the JDK correctly by running the following in your terminal:
-```javac -version```  
+```
+javac -version
+```  
 
 ## 2. Installing maven
 
 ### Using the terminal to install maven globally
   
 **Mac OSX** with Homebrew*  
-```brew install maven```
+```
+brew install maven
+```
 
 **Linux**  
-```sudo apt-get install maven```  
+```
+sudo apt-get install maven
+```  
 
 ### Local install using the maven package  
   
@@ -40,24 +50,28 @@ You can just download and unpack maven into your project folder, either run the 
 
 ## 3. Compile benchmarks  
 **Run:**  
-```mvn clean install```
+```
+mvn clean install
+```  
+**This will generate a benchmarks.jar in: /target**
 
-This will generate a benchmarks.jar in: /target
-
-4. Run the benchmarks  
+## 4. Run the benchmarks  
 **Run the following command**
-```java -jar target/benchmarks.jar```
+```
+java -jar target/benchmarks.jar
+```
 Enable JSON output by adding the --json flag to your command or run:  
-```java -jar benchmarks.jar -rf json```
+```
+java -jar benchmarks.jar -rf json
+```
 
-You can export your benchmark to other formats, to see them run:  
-```java -jar benchmarks.jar -lrf```
+> You can export your benchmark to other formats, to see them run: `java -jar benchmarks.jar -lrf`
 
-4. Run benchmarks  
+For more check out the wiki:
+Writing a benchmark
+Useful Articles
 
-
-
-# Writing your benchmark  
+# Writing a benchmark  
 
 ### Here is a simple example  
 
